@@ -3,16 +3,17 @@
 
 ### 通用接口
 <hr/>
-1　<b>列表接口</b><br/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>1-1　新增　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>1-2　删除　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>1-3　修改　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>1-4　查找　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>1-5　排序　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>1-6　筛选　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
-2　支付接口　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
-3　隐私通讯接口　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
-4　数据同步接口　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+<b>列表接口</b><br/>
+<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　加载　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　新增　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　删除　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　修改　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　查找　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　排序　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　筛选　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+支付接口　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+隐私通讯接口　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+数据同步接口　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 
 ### Pcweb管理端接口
 <hr/>
