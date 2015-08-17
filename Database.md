@@ -1,7 +1,8 @@
 ## 数据字典
 
+管理员 
     -- ----------------------------
-    -- 管理员 Table structure for pky_admin
+    -- Table structure for pky_admin
     -- ----------------------------
     DROP TABLE IF EXISTS `pky_admin`;
     CREATE TABLE `pky_admin` (
@@ -17,10 +18,11 @@
       `logintime` int(10) unsigned NOT NULL COMMENT '登录时间',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;
-    
+
+管理组    
     
     -- ----------------------------
-    -- 管理组 Table structure for pky_admanage
+    -- Table structure for pky_admanage
     -- ----------------------------
     DROP TABLE IF EXISTS `pky_admanage`;
     CREATE TABLE `pky_admanage` (
