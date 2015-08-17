@@ -15,4 +15,4 @@
 
 ### 支付模型
 <hr/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/cashflow.gif>
+<img src=https://github.com/kac8/Parkying/blob/master/temp/cashflow1.gif>

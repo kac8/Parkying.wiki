@@ -12,3 +12,7 @@
 ### 事件模型
 <hr/>
 <img src=https://github.com/kac8/Parkying/blob/master/temp/event.gif>
+
+### 支付模型
+<hr/>
+<img src=https://github.com/kac8/Parkying/blob/master/temp/cashflow.gif>
