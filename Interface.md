@@ -19,7 +19,7 @@
 
 数据同步接口　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 
-### Pcweb管理端接口
+### PcWeb管理端接口
 <hr/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
@@ -28,7 +28,7 @@
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 
-### Pcweb前端接口
+### PcWeb前端接口
 <hr/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
@@ -37,7 +37,7 @@
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 
-### Webapp前端接口
+### WebApp前端接口
 <hr/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
