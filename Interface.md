@@ -2,7 +2,7 @@
 <br/>
 
 ### 通用接口
-<hr/>
+<br/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 <img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>1-1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 <img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>1-2　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
