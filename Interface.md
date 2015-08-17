@@ -1,3 +1,5 @@
 ## 接口描述
 
-### 会员管理接口
+<br/>
+### 基本框架
+<img src=https://github.com/kac8/Parkying/blob/master/temp/interface.png>
