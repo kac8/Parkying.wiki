@@ -1,12 +1,12 @@
 ## 接口描述
 <br/>
-*** 负责该文档的维护和更新
-最后更新时间：2015-08-17 14:31
+维护：辛海涛<br/>
+更新：2015-08-17 14:31
 
 ### 通用接口
 <hr/>
 列表接口<br/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　加载　[»](https://github.com/kac8/Parkying/wiki/Home)<br/> 
+<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　加载　[»](https://github.com/kac8/Parkying/wiki/Home)
 <img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　新增　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 <img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　删除　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 <img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　修改　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
