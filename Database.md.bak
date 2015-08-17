@@ -738,6 +738,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=7 DEFAULT CHARSET=utf8;
+
+站点管理
     
     -- ----------------------------
     -- Table structure for pky_site
@@ -750,51 +752,9 @@
       `sitelang` varchar(50) NOT NULL COMMENT '站点语言包',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;
-    
-    -- ----------------------------
-    -- Table structure for pky_soft
-    -- ----------------------------
-    DROP TABLE IF EXISTS `pky_soft`;
-    CREATE TABLE `pky_soft` (
-      `id` int(10) unsigned NOT NULL AUTO_INCREMENT COMMENT '软件信息id',
-      `siteid` smallint(5) unsigned NOT NULL DEFAULT '1' COMMENT '站点id',
-      `classid` smallint(5) unsigned NOT NULL COMMENT '所属栏目id',
-      `parentid` smallint(5) unsigned NOT NULL COMMENT '所属栏目上级id',
-      `parentstr` varchar(80) NOT NULL COMMENT '所属栏目上级id字符串',
-      `mainid` smallint(5) NOT NULL COMMENT '二级类别id',
-      `mainpid` smallint(5) NOT NULL COMMENT '二级类别父id',
-      `mainpstr` varchar(80) NOT NULL COMMENT '二级累呗父id字符串',
-      `title` varchar(80) NOT NULL COMMENT '标题',
-      `colorval` char(10) NOT NULL COMMENT '字体颜色',
-      `boldval` char(10) NOT NULL COMMENT '字体加粗',
-      `flag` varchar(30) NOT NULL COMMENT '属性',
-      `filetype` char(4) NOT NULL COMMENT '文件类型',
-      `softtype` char(10) NOT NULL COMMENT '软件类型',
-      `language` char(10) NOT NULL COMMENT '界面语言',
-      `accredit` char(10) NOT NULL COMMENT '授权方式',
-      `softsize` varchar(10) NOT NULL COMMENT '软件大小',
-      `unit` char(4) NOT NULL COMMENT '软件大小单位',
-      `runos` varchar(50) NOT NULL COMMENT '运行环境',
-      `website` varchar(255) NOT NULL COMMENT '官方网站',
-      `demourl` varchar(255) NOT NULL COMMENT '演示地址',
-      `dlurl` varchar(255) NOT NULL COMMENT '下载地址',
-      `source` varchar(50) NOT NULL COMMENT '文章来源',
-      `author` varchar(50) NOT NULL COMMENT '作者编辑',
-      `linkurl` varchar(255) NOT NULL COMMENT '跳转链接',
-      `keywords` varchar(50) NOT NULL COMMENT '关键字',
-      `description` varchar(255) NOT NULL COMMENT '描述',
-      `content` mediumtext NOT NULL COMMENT '内容',
-      `picurl` varchar(100) NOT NULL COMMENT '缩略图片',
-      `picarr` text NOT NULL COMMENT '组图',
-      `hits` mediumint(8) unsigned NOT NULL COMMENT '点击次数',
-      `orderid` int(10) unsigned NOT NULL COMMENT '排列排序',
-      `posttime` int(10) NOT NULL COMMENT '更新时间',
-      `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
-      `delstate` set('true') NOT NULL COMMENT '删除状态',
-      `deltime` int(10) unsigned NOT NULL COMMENT '删除时间',
-      PRIMARY KEY (`id`)
-    ) ENGINE=MyISAM AUTO_INCREMENT=3 DEFAULT CHARSET=utf8;
-    
+
+站点管理
+   
     -- ----------------------------
     -- Table structure for pky_sysevent
     -- ----------------------------
@@ -810,6 +770,8 @@
       `ip` varchar(20) NOT NULL COMMENT '操作ip',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=1080 DEFAULT CHARSET=utf8;
+
+站点类别管理
     
     -- ----------------------------
     -- Table structure for pky_u_live
@@ -829,6 +791,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+
+上传文件管理
     
     -- ----------------------------
     -- Table structure for pky_uploads
@@ -843,6 +807,8 @@
       `posttime` int(10) NOT NULL COMMENT '上传日期',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=158 DEFAULT CHARSET=utf8;
+
+评论管理
     
     -- ----------------------------
     -- Table structure for pky_usercomment

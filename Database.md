@@ -828,7 +828,9 @@
       `isshow` tinyint(1) unsigned NOT NULL COMMENT '是否显示',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=11 DEFAULT CHARSET=utf8;
-    
+
+收藏管理
+        
     -- ----------------------------
     -- Table structure for pky_userfavorite
     -- ----------------------------
@@ -845,7 +847,9 @@
       `isshow` tinyint(1) unsigned NOT NULL COMMENT '是否显示',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=utf8;
-    
+ 
+用户组管理
+       
     -- ----------------------------
     -- Table structure for pky_usergroup
     -- ----------------------------
@@ -859,7 +863,9 @@
       `color` varchar(10) NOT NULL COMMENT '头衔颜色',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=7 DEFAULT CHARSET=utf8;
-    
+
+投票管理
+        
     -- ----------------------------
     -- Table structure for pky_vote
     -- ----------------------------
@@ -880,7 +886,9 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;
-    
+
+投票记录
+        
     -- ----------------------------
     -- Table structure for pky_votedata
     -- ----------------------------
@@ -894,7 +902,9 @@
       `ip` varchar(30) NOT NULL COMMENT '投票ip',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
-    
+
+投票选项
+        
     -- ----------------------------
     -- Table structure for pky_voteoption
     -- ----------------------------
@@ -905,7 +915,9 @@
       `options` varchar(30) NOT NULL COMMENT '投票选项',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=5 DEFAULT CHARSET=utf8;
-    
+
+变量管理
+            
     -- ----------------------------
     -- Table structure for pky_webconfig
     -- ----------------------------
@@ -920,7 +932,9 @@
       `orderid` smallint(5) unsigned NOT NULL COMMENT '排列排序',
       PRIMARY KEY (`varname`)
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
-    
+
+友情链接
+            
     -- ----------------------------
     -- Table structure for pky_weblink
     -- ----------------------------
@@ -940,7 +954,9 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=utf8;
-    
+
+投票类型
+            
     -- ----------------------------
     -- Table structure for pky_weblinktype
     -- ----------------------------
