@@ -1,5 +1,5 @@
 ## 接口描述
-维护：辛海涛<br/>
+维护：[海涛](http://wpa.qq.com/msgrd?v=3&amp;uin=932321904&amp;site=qq&amp;menu=yes)
 更新：2015-08-17 14:31
 
 ### 通用接口
