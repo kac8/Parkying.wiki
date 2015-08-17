@@ -4,7 +4,7 @@
 ### 通用接口
 <hr/>
 列表接口<br/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　加载　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+<img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　加载　[»](https://github.com/kac8/Parkying/wiki/Home)<br/> 
 <img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　新增　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 <img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　删除　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 <img src=https://github.com/kac8/Parkying/blob/master/temp/subTypeBg.gif>　修改　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
