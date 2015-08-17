@@ -1,13 +1,5 @@
 ## 接口描述
-
 <br/>
-### 业务模型
-<hr/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/interface.png>
-
-### 车位预约流程
-<hr/>
-<img src=https://github.com/kac8/Parkying/blob/master/temp/yuyue_1.gif>
 
 ### 通用接口
 <hr/>
@@ -18,7 +10,16 @@
 3　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 4　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 
-### PCweb接口
+### Admin接口
+<hr/>
+1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
+
+### Web接口
 <hr/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
 1　[»](https://github.com/kac8/Parkying/wiki/Home)<br/>
