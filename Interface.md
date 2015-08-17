@@ -2,4 +2,5 @@
 
 <br/>
 ### 基本框架
+<hr/>
 <img src=https://github.com/kac8/Parkying/blob/master/temp/interface.png>
