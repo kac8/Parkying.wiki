@@ -20,7 +20,7 @@
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;
 
-管理组    
+广告管理    
     
     -- ----------------------------
     -- Table structure for pky_admanage
@@ -42,6 +42,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=3 DEFAULT CHARSET=utf8;
+
+管理组
     
     -- ----------------------------
     -- Table structure for pky_admingroup
@@ -55,6 +57,8 @@
       `checkinfo` set('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=utf8;
+
+便签
     
     -- ----------------------------
     -- Table structure for pky_adminnotes
@@ -67,6 +71,8 @@
       `postip` varchar(30) NOT NULL COMMENT '提交IP',
       PRIMARY KEY (`uname`)
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+
+管理员权限
     
     -- ----------------------------
     -- Table structure for pky_adminprivacy
@@ -80,6 +86,8 @@
       `action` varchar(10) NOT NULL COMMENT '可执行操作'
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
     
+广告位类型
+
     -- ----------------------------
     -- Table structure for pky_adtype
     -- ----------------------------
@@ -96,6 +104,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=3 DEFAULT CHARSET=utf8;
+
+级联组
     
     -- ----------------------------
     -- Table structure for pky_cascade
@@ -108,6 +118,8 @@
       `orderid` smallint(5) unsigned NOT NULL COMMENT '排列排序',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=7 DEFAULT CHARSET=utf8;
+
+级联数据
     
     -- ----------------------------
     -- Table structure for pky_cascadedata
@@ -122,6 +134,8 @@
       `level` tinyint(1) unsigned NOT NULL COMMENT '级联数据层次',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=20020 DEFAULT CHARSET=utf8;
+    
+自定义字段    
     
     -- ----------------------------
     -- Table structure for pky_diyfield
@@ -144,6 +158,8 @@
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=21 DEFAULT CHARSET=utf8;
     
+菜单管理    
+    
     -- ----------------------------
     -- Table structure for pky_diymenu
     -- ----------------------------
@@ -158,6 +174,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+
+自定义模型
     
     -- ----------------------------
     -- Table structure for pky_diymodel
@@ -173,6 +191,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=13 DEFAULT CHARSET=utf8;
+
+登录失败
     
     -- ----------------------------
     -- Table structure for pky_failedlogin
@@ -186,6 +206,8 @@
       `isadmin` tinyint(1) NOT NULL COMMENT '是否是管理员',
       PRIMARY KEY (`username`)
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+
+碎片数据管理
     
     -- ----------------------------
     -- Table structure for pky_fragment
@@ -200,6 +222,8 @@
       `posttime` int(10) unsigned NOT NULL COMMENT '更新时间',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+
+货到方式
     
     -- ----------------------------
     -- Table structure for pky_getmode
@@ -212,6 +236,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=3 DEFAULT CHARSET=utf8;
+
+商品管理
     
     -- ----------------------------
     -- Table structure for pky_goods
@@ -258,6 +284,8 @@
       `deltime` int(10) NOT NULL COMMENT '删除时间',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=26 DEFAULT CHARSET=utf8;
+
+商品属性
     
     -- ----------------------------
     -- Table structure for pky_goodsattr
@@ -271,6 +299,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=utf8;
+    
+商品品牌    
     
     -- ----------------------------
     -- Table structure for pky_goodsbrand
@@ -287,6 +317,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=5 DEFAULT CHARSET=utf8;
+
+商品标记
     
     -- ----------------------------
     -- Table structure for pky_goodsflag
@@ -299,6 +331,8 @@
       `orderid` smallint(5) unsigned NOT NULL COMMENT '排列排序',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=6 DEFAULT CHARSET=utf8;
+
+订单
     
     -- ----------------------------
     -- Table structure for pky_goodsorder
@@ -335,6 +369,8 @@
       `deltime` int(10) unsigned NOT NULL COMMENT '删除时间',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=15 DEFAULT CHARSET=utf8;
+
+商品类型
     
     -- ----------------------------
     -- Table structure for pky_goodstype
@@ -351,6 +387,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '隐藏类别',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=37 DEFAULT CHARSET=utf8;
+
+单页管理
     
     -- ----------------------------
     -- Table structure for pky_info
@@ -365,6 +403,8 @@
       `posttime` int(10) unsigned NOT NULL COMMENT '更新时间',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=6 DEFAULT CHARSET=utf8;
+    
+栏目管理
     
     -- ----------------------------
     -- Table structure for pky_infoclass
@@ -388,6 +428,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=26 DEFAULT CHARSET=utf8;
+
+信息标记
     
     -- ----------------------------
     -- Table structure for pky_infoflag
@@ -400,6 +442,8 @@
       `orderid` smallint(5) unsigned NOT NULL COMMENT '排列排序',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=7 DEFAULT CHARSET=utf8;
+
+图片管理
     
     -- ----------------------------
     -- Table structure for pky_infoimg
@@ -441,6 +485,8 @@
       `live_tip` text NOT NULL,
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=36 DEFAULT CHARSET=utf8;
+
+文章管理
     
     -- ----------------------------
     -- Table structure for pky_infolist
@@ -475,6 +521,8 @@
       `deltime` int(10) unsigned NOT NULL COMMENT '删除时间',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=34 DEFAULT CHARSET=utf8;
+
+来源管理
     
     -- ----------------------------
     -- Table structure for pky_infosrc
@@ -487,6 +535,8 @@
       `orderid` smallint(5) unsigned NOT NULL COMMENT '来源排序',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+
+招聘管理
     
     -- ----------------------------
     -- Table structure for pky_job
@@ -512,6 +562,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=6 DEFAULT CHARSET=utf8;
+
+直播管理
     
     -- ----------------------------
     -- Table structure for pky_live
@@ -528,6 +580,8 @@
       `pic_0` varchar(100) DEFAULT NULL,
       PRIMARY KEY (`liveId`)
     ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+快捷方式管理
     
     -- ----------------------------
     -- Table structure for pky_lnk
@@ -541,6 +595,8 @@
       `orderid` smallint(5) unsigned NOT NULL COMMENT '排列排序',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=5 DEFAULT CHARSET=utf8;
+
+二级类别管理
     
     -- ----------------------------
     -- Table structure for pky_maintype
@@ -556,6 +612,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+
+会员管理
     
     -- ----------------------------
     -- Table structure for pky_member
@@ -607,6 +665,8 @@
       `weiboid` varchar(32) NOT NULL COMMENT '绑定微博',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=10 DEFAULT CHARSET=utf8;
+
+留言管理
     
     -- ----------------------------
     -- Table structure for pky_message
@@ -628,6 +688,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=utf8;
+
+导航菜单管理
     
     -- ----------------------------
     -- Table structure for pky_nav
@@ -647,6 +709,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '隐藏导航',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=15 DEFAULT CHARSET=utf8;
+
+支付管理
     
     -- ----------------------------
     -- Table structure for pky_paymode
@@ -660,6 +724,8 @@
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=3 DEFAULT CHARSET=utf8;
     
+配送方式管理
+
     -- ----------------------------
     -- Table structure for pky_postmode
     -- ----------------------------
@@ -672,6 +738,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=7 DEFAULT CHARSET=utf8;
+
+站点管理
     
     -- ----------------------------
     -- Table structure for pky_site
@@ -684,51 +752,9 @@
       `sitelang` varchar(50) NOT NULL COMMENT '站点语言包',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;
-    
-    -- ----------------------------
-    -- Table structure for pky_soft
-    -- ----------------------------
-    DROP TABLE IF EXISTS `pky_soft`;
-    CREATE TABLE `pky_soft` (
-      `id` int(10) unsigned NOT NULL AUTO_INCREMENT COMMENT '软件信息id',
-      `siteid` smallint(5) unsigned NOT NULL DEFAULT '1' COMMENT '站点id',
-      `classid` smallint(5) unsigned NOT NULL COMMENT '所属栏目id',
-      `parentid` smallint(5) unsigned NOT NULL COMMENT '所属栏目上级id',
-      `parentstr` varchar(80) NOT NULL COMMENT '所属栏目上级id字符串',
-      `mainid` smallint(5) NOT NULL COMMENT '二级类别id',
-      `mainpid` smallint(5) NOT NULL COMMENT '二级类别父id',
-      `mainpstr` varchar(80) NOT NULL COMMENT '二级累呗父id字符串',
-      `title` varchar(80) NOT NULL COMMENT '标题',
-      `colorval` char(10) NOT NULL COMMENT '字体颜色',
-      `boldval` char(10) NOT NULL COMMENT '字体加粗',
-      `flag` varchar(30) NOT NULL COMMENT '属性',
-      `filetype` char(4) NOT NULL COMMENT '文件类型',
-      `softtype` char(10) NOT NULL COMMENT '软件类型',
-      `language` char(10) NOT NULL COMMENT '界面语言',
-      `accredit` char(10) NOT NULL COMMENT '授权方式',
-      `softsize` varchar(10) NOT NULL COMMENT '软件大小',
-      `unit` char(4) NOT NULL COMMENT '软件大小单位',
-      `runos` varchar(50) NOT NULL COMMENT '运行环境',
-      `website` varchar(255) NOT NULL COMMENT '官方网站',
-      `demourl` varchar(255) NOT NULL COMMENT '演示地址',
-      `dlurl` varchar(255) NOT NULL COMMENT '下载地址',
-      `source` varchar(50) NOT NULL COMMENT '文章来源',
-      `author` varchar(50) NOT NULL COMMENT '作者编辑',
-      `linkurl` varchar(255) NOT NULL COMMENT '跳转链接',
-      `keywords` varchar(50) NOT NULL COMMENT '关键字',
-      `description` varchar(255) NOT NULL COMMENT '描述',
-      `content` mediumtext NOT NULL COMMENT '内容',
-      `picurl` varchar(100) NOT NULL COMMENT '缩略图片',
-      `picarr` text NOT NULL COMMENT '组图',
-      `hits` mediumint(8) unsigned NOT NULL COMMENT '点击次数',
-      `orderid` int(10) unsigned NOT NULL COMMENT '排列排序',
-      `posttime` int(10) NOT NULL COMMENT '更新时间',
-      `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
-      `delstate` set('true') NOT NULL COMMENT '删除状态',
-      `deltime` int(10) unsigned NOT NULL COMMENT '删除时间',
-      PRIMARY KEY (`id`)
-    ) ENGINE=MyISAM AUTO_INCREMENT=3 DEFAULT CHARSET=utf8;
-    
+
+站点管理
+   
     -- ----------------------------
     -- Table structure for pky_sysevent
     -- ----------------------------
@@ -744,6 +770,8 @@
       `ip` varchar(20) NOT NULL COMMENT '操作ip',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=1080 DEFAULT CHARSET=utf8;
+
+站点类别管理
     
     -- ----------------------------
     -- Table structure for pky_u_live
@@ -763,6 +791,8 @@
       `checkinfo` enum('true','false') NOT NULL COMMENT '审核状态',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+
+上传文件管理
     
     -- ----------------------------
     -- Table structure for pky_uploads
@@ -777,6 +807,8 @@
       `posttime` int(10) NOT NULL COMMENT '上传日期',
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM AUTO_INCREMENT=158 DEFAULT CHARSET=utf8;
+
+评论管理
     
     -- ----------------------------
     -- Table structure for pky_usercomment
